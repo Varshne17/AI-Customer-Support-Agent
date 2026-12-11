@@ -1,0 +1,14 @@
+langgraph
+langchain
+langchain-groq
+langchain-google-genai
+langchain-text-splitters
+chromadb
+sentence-transformers
+pypdf
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+reportlab
